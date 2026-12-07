@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OldBuy Products</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f4f4;
+  color: #222;
+}
+header {
+  background: #142b45;
+  color: white;
+  text-align: center;
+  padding: 22px;
+}
+nav {
+  background: white;
+  padding: 15px;
+  text-align: center;
+}
+nav a {
+  margin: 12px;
+  color: #142b45;
+  text-decoration: none;
+}
+h2 {
+  text-align: center;
+}
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 15px;
+  padding: 20px;
+}
+.product {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 2px 8px #ddd;
+}
+.price {
+  color: green;
+  font-weight: bold;
+}
+button {
+  background: #142b45;
+  color: white;
+  border: 0;
+  padding: 12px 20px;
+  border-radius: 6px;
+}
+footer {
+  background: #142b45;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>OldBuy</h1>
+<p>Second Hand Shopping</p>
+</header>
+<nav>
+<a href="index.html">Home</a>
+<a href="products.html">Products</a>
+</nav>
+<h2>Our Products</h2>
+<div class="products">
+<div class="product">
+<h3>Mobile Phone</h3>
+<p>Used Smartphone</p>
+<p class="price">₹5,000</p>
+<button>Contact Seller</button>
+</div>
+<div class="product">
+<h3>Clothes</h3>
+<p>Pre-Owned Fashion</p>
+<p class="price">₹500</p>
+<button>Contact Seller</button>
+</div>
+<div class="product">
+<h3>Electronics</h3>
+<p>Used Electronics</p>
+<p class="price">₹2,000</p>
+<button>Contact Seller</button>
+</div>
+</div>
+<footer>
+<p>© 2026 OldBuy</p>
+</footer>
+</body>
+</html>
